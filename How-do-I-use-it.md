@@ -23,7 +23,7 @@ Enable everything on this picture:
 ![image](https://github.com/user-attachments/assets/caf0fb48-92e8-4b81-b9ed-8514729e7922)
 
 This is just in case.
-Scroll down and you will se Bot Permisions, enable ADMINSTRATOR
+Scroll down and you will see Bot Permissions, enable ADMINSTRATOR
 
 ![image](https://github.com/user-attachments/assets/ac26c33c-8fd1-433f-a27a-dc69c65e7dae)
 
@@ -42,7 +42,7 @@ Check bot.
 
 ![image](https://github.com/user-attachments/assets/2df1233e-4e38-46b1-8de1-3da0a6361815)
 
-Enable Adminstrator.
+Enable Administrator.
 
 ![image](https://github.com/user-attachments/assets/d6aa2c84-1bc3-4885-8951-590e75db4878)
 
